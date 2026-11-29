@@ -1,8 +1,7 @@
 import { useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import { ArrowUpRight, Menu, X } from 'lucide-react';
-// Se você importava a imagem de src/assets, mantenha o seu import aqui em cima:
-// import logoImg from '../assets/logo.png';
+import { COMPANY_INFO } from '../data/siteData';
 
 const NAV_ITEMS = [
   { label: 'Início', to: '/' },
@@ -19,27 +18,23 @@ export function Header() {
     <header className="fixed top-4 inset-x-0 z-50 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto rounded-2xl border border-white/15 bg-[#0C1933]/75 backdrop-blur-xl shadow-[0_12px_40px_rgba(6,13,28,0.55)] px-5 sm:px-7 py-3">
         <div className="flex items-center justify-between gap-4">
-          {/* Logo Original Ampliada */}
+          {/* Logo e Letreiro */}
           <Link
             to="/"
-            onClick={() => setMobileOpen(false)}
-            className="group inline-flex items-center gap-3.5 shrink-0"
+            aria-label={COMPANY_INFO.name}
+            className="inline-flex items-center gap-3 sm:gap-4 shrink-0 group focus:outline-none"
           >
-            <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-full overflow-hidden shrink-0 border-2 border-gold-400/75 bg-[#091326] shadow-[0_0_18px_rgba(212,175,55,0.35)]">
-  <img
-    src="/logomegabrasil.jpg"
-    alt="Mega Brasil Associados"
-    className="w-full h-full object-cover scale-105 transition-transform duration-300 group-hover:scale-110"
-  />
-</div>
-            <div className="flex flex-col justify-center">
-              <span className="font-display font-bold text-xl sm:text-[22px] tracking-tight text-white leading-none group-hover:text-blue-100 transition-colors">
-                Mega Brasil
-              </span>
-              <span className="font-mono font-semibold text-[11px] uppercase tracking-[0.28em] text-gold-300 leading-none mt-1.5">
-                Associados
-              </span>
-            </div>
+            <img
+              src={COMPANY_INFO.logoSymbol}
+              alt=""
+              aria-hidden="true"
+              className="h-12 sm:h-14 lg:h-16 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03]"
+            />
+            <img
+              src={COMPANY_INFO.logoWordmark}
+              alt={COMPANY_INFO.name}
+              className="h-10 sm:h-12 lg:h-14 w-auto object-contain brightness-150 contrast-125 drop-shadow-[0_0_10px_rgba(255,255,255,0.2)]"
+            />
           </Link>
 
           {/* Menu Central Desktop */}

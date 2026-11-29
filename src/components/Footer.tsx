@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ArrowUpRight, Mail, Phone, ShieldCheck } from 'lucide-react';
+import { COMPANY_INFO } from '../data/siteData';
 
 const NAV_LINKS = [
   { label: 'Início', to: '/' },
@@ -25,22 +26,22 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-14 border-b border-white/10">
           {/* Coluna 1: Identidade Institucional e CNPJ */}
           <div className="lg:col-span-4 space-y-5">
-            <Link to="/" className="group inline-flex items-center gap-4">
-              <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full overflow-hidden shrink-0 border-2 border-gold-400/75 bg-[#091326] shadow-[0_0_20px_rgba(212,175,55,0.3)]">
-                <img
-                  src="/logomegabrasil.jpg"
-                  alt="Mega Brasil Associados"
-                  className="w-full h-full object-cover scale-105 transition-transform duration-300 group-hover:scale-110"
-                />
-              </div>
-              <div className="flex flex-col justify-center">
-                <span className="font-display font-bold text-2xl tracking-tight text-white leading-none">
-                  Mega Brasil
-                </span>
-                <span className="font-semibold text-xs uppercase tracking-[0.26em] text-gold-300 leading-none mt-2">
-                  Associados
-                </span>
-              </div>
+            <Link
+              to="/"
+              aria-label={COMPANY_INFO.name}
+              className="inline-flex items-center gap-3.5 sm:gap-4 group"
+            >
+              <img
+                src={COMPANY_INFO.logoSymbol}
+                alt=""
+                aria-hidden="true"
+                className="h-14 sm:h-16 lg:h-[72px] w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03]"
+              />
+              <img
+                src={COMPANY_INFO.logoWordmark}
+                alt={COMPANY_INFO.name}
+                className="h-10 sm:h-12 lg:h-[52px] w-auto max-w-[220px] sm:max-w-[270px] object-contain brightness-150 contrast-125 drop-shadow-[0_0_10px_rgba(255,255,255,0.2)]"
+              />
             </Link>
 
             <p className="text-sm text-slate-300 leading-relaxed max-w-sm">

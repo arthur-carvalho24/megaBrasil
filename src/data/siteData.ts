@@ -22,12 +22,23 @@ export const SERVICE_LINKS = [
 
 export const COMPANY_INFO = {
   name: 'Mega Brasil Associados',
-  logo: '/logomegabrasil.jpeg',
+  cnpj: '43.695.928/0001-40',
+  logoSymbol: '/logocrua.png',
+  logoWordmark: '/nomecru.png',
+  brandSizing: {
+    headerSymbol: 'h-12 sm:h-14 lg:h-16 w-auto object-contain',
+    headerWordmark:
+      'h-10 sm:h-12 lg:h-14 w-auto object-contain brightness-150 contrast-125 drop-shadow-[0_0_10px_rgba(255,255,255,0.2)]',
+    footerSymbol: 'h-14 sm:h-16 lg:h-[72px] w-auto object-contain',
+    footerWordmark:
+      'h-10 sm:h-12 lg:h-[52px] w-auto max-w-[230px] sm:max-w-[280px] object-contain brightness-150 contrast-125 drop-shadow-[0_0_10px_rgba(255,255,255,0.2)]',
+  },
   tagline:
     'Engenharia de sistemas, inteligência de dados e consultoria tecnológica para operações empresariais e jurídicas.',
-  email: 'contato@megabrasilassociados.com.br',
-  phone: '(00) 00000-0000',
-  whatsappNumber: '5500000000000',
+  email: 'financeiro@megabrasilassociados.com.br',
+  phone: '(83) 3190-0110',
+  phoneHref: 'tel:+558331900110',
+  whatsappNumber: '',
   address: 'Atendimento consultivo sob agendamento',
 };
 
