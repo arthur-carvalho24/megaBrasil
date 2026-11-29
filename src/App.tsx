@@ -1,7 +1,7 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { Layout } from './components/Layout';
 import { ScrollToTop } from './components/ScrollToTop';
-import { Home } from './pages/Home';
+import { Home } from './pages/home';
 import { About } from './pages/About';
 import { Services } from './pages/Services';
 import { Methodology } from './pages/Methodology';

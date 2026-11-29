@@ -1,17 +1,7 @@
 import { Link } from 'react-router-dom';
 import { motion, type Variants } from 'framer-motion';
 
-const fadeInUp: Variants = {
-  hidden: { opacity: 0, y: 20 },
-  visible: {
-    opacity: 1,
-    y: 0,
-    transition: {
-      duration: 0.6,
-      ease: [0.22, 1, 0.36, 1] as const,
-    },
-  },
-};
+
 import {
   ArrowRight,
   ArrowUpRight,
@@ -24,9 +14,16 @@ import {
 import { LiquidMetalCard } from '../components/ui/LiquidMetalCard';
 import { HOME_SERVICES } from '../data/siteData';
 
-const fadeUp = {
-  hidden: { opacity: 0, y: 18 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.55, ease: 'easeOut' } },
+const fadeUp: Variants = {
+  hidden: { opacity: 0, y: 20 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: {
+      duration: 0.6,
+      ease: [0.22, 1, 0.36, 1] as const,
+    },
+  },
 };
 
 const METHODOLOGY_STEPS = [
