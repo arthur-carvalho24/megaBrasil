@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian-950: #0E182B;
+  --color-obsidian-900: #13223B;
+  --color-obsidian-850: #182A4A;
+  --color-obsidian-800: #1E345B;
+  --color-obsidian-700: #294575;
+
+  --color-steel-300: #60A5FA;
+  --color-steel-400: #3B82F6;
+  --color-steel-500: #2563EB;
+  --color-steel-600: #1D4ED8;
+
+  --color-gold-300: #FDE047;
+  --color-gold-400: #FACC15;
+  --color-gold-500: #D4AF37;
+  --color-gold-600: #A68523;
+
+  --color-emeraldTech-400: #34D399;
+  --color-emeraldTech-500: #10B981;
+  --color-emeraldTech-600: #059669;
+
+  --font-sans: "Manrope", sans-serif;
+  --font-display: "Bricolage Grotesque", sans-serif;
+  --font-editorial: "Newsreader", serif;
+  --font-mono: "Manrope", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #15284B;
+    color: #F8FAFC;
+  }
+
+  body {
+    font-family: "Manrope", sans-serif;
+    overflow-x: hidden;
+    background-color: #15284B;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: "Bricolage Grotesque", sans-serif;
+    letter-spacing: -0.025em;
+  }
+}
